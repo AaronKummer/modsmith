@@ -1,0 +1,24 @@
+// =============================================================
+// TECHNOMANCER - Damage-over-time Status Effects
+// =============================================================
+
+// NANITE DEVOUR - DoT from Nanite Swarm
+new entry "YOURMOD_NANITE_DEVOUR"
+type "StatusData"
+data "StatusType" "DAMAGE"
+data "ForGameMaster" "Yes"
+data "InitiateCombat" "Yes"
+data "DisplayName" "YOURMOD_NANITE_DEVOUR_DisplayName"
+data "DisplayNameRef" "|Nanite Infestation|"
+data "Description" "YOURMOD_NANITE_DEVOUR_Description"
+data "DescriptionRef" "|Self-replicating nanites are consuming organic matter. Deals [1] poison damage per turn.|"
+data "DescriptionParams" "Damage"
+data "Icon" "statIcons_Poisoned"
+data "FormatColor" "Poison"
+data "StatusEffect" "RS3_FX_GP_Status_Poisoned_01:Dummy_BodyFX"
+data "MaterialType" "FadingOverlay"
+data "MaterialApplyBody" "Yes"
+data "MaterialApplyArmor" "Yes"
+data "DamageStats" "Stats_YOURMOD_NaniteDevour"
+data "StackId" "Stack_YOURMOD_NaniteDevour"
+data "StatusGroups" "SG_Debuff;SG_Poisoned"

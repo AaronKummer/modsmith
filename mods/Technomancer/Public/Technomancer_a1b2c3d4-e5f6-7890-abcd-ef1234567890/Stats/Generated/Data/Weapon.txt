@@ -1,0 +1,56 @@
+// =============================================================
+// TECHNOMANCER - Weapons
+// =============================================================
+
+// LASER SWORD - "Photon Edge"
+// One-handed sword that deals Fire damage with a lightsaber feel
+// Uses sword animations but with fire damage type for the glow
+// Grants the Monofilament Lash skill when equipped
+new entry "WPN_YOURMOD_Photon_Edge"
+type "Weapon"
+using "_Swords"
+data "Damage" "14"
+data "Damage Type" "Fire"
+data "Damage Range" "5"
+data "DamageFromBase" "75"
+data "CriticalDamage" "175"
+data "CriticalChance" "10"
+data "Requirements" "Finesse 12"
+data "Value" "1200"
+data "Weight" "500"
+data "Skills" "Target_YOURMOD_Monofilament_Lash"
+data "ItemColor" "DefaultRed"
+
+// PHOTON EDGE MK II - two-handed version, more damage
+new entry "WPN_YOURMOD_Photon_Edge_2H"
+type "Weapon"
+using "_TwoHandedSwords"
+data "Damage" "20"
+data "Damage Type" "Fire"
+data "Damage Range" "5"
+data "DamageFromBase" "115"
+data "CriticalDamage" "175"
+data "CriticalChance" "10"
+data "Requirements" "Finesse 14"
+data "Value" "1800"
+data "Weight" "800"
+data "Skills" "Target_YOURMOD_Monofilament_Lash"
+data "ItemColor" "DefaultRed"
+
+// MONOFILAMENT WHIP - dedicated whip weapon
+// Uses dagger stats but with extended range
+new entry "WPN_YOURMOD_Monofilament_Whip"
+type "Weapon"
+using "_Swords"
+data "Damage" "10"
+data "Damage Type" "Physical"
+data "Damage Range" "15"
+data "DamageFromBase" "60"
+data "CriticalDamage" "200"
+data "CriticalChance" "15"
+data "WeaponRange" "200"
+data "Requirements" "Finesse 11"
+data "Value" "900"
+data "Weight" "300"
+data "Skills" "Target_YOURMOD_Monofilament_Lash"
+data "ItemColor" "DefaultGray"

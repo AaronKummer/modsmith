@@ -1,0 +1,102 @@
+Version 1
+SubGoalCombiner SGC_AND
+INITSECTION
+KBSECTION
+
+// ============================================
+// TUTORIAL SHIP - Spawn Violet when game starts on tutorial
+// ============================================
+IF
+GameStarted("TUT_Tutorial_A",_)
+AND
+NOT DB_YOURMOD_Violet_TUT_Done(1)
+THEN
+DB_YOURMOD_Violet_TUT_Done(1);
+TimerLaunch("YOURMOD_SpawnViolet_TUT", 3000);
+
+IF
+TimerFinished("YOURMOD_SpawnViolet_TUT")
+AND
+DB_IsPlayer(_Player)
+THEN
+// Give starter Technomancer skills directly to first player
+CharacterAddSkill(_Player, "Target_YOURMOD_Monofilament_Lash", 1);
+CharacterAddSkill(_Player, "Projectile_YOURMOD_Nanite_Swarm", 1);
+CharacterAddSkill(_Player, "Shout_YOURMOD_Overclock", 1);
+
+// ============================================
+// FORT JOY - Spawn Violet when Fort Joy region starts
+// ============================================
+IF
+RegionStarted("FJ_FortJoy_Main")
+AND
+NOT DB_YOURMOD_Violet_FJ_Done(1)
+THEN
+DB_YOURMOD_Violet_FJ_Done(1);
+TimerLaunch("YOURMOD_SpawnViolet_FJ", 3000);
+
+IF
+TimerFinished("YOURMOD_SpawnViolet_FJ")
+AND
+DB_IsPlayer(_Player)
+THEN
+// Give full skill set on Fort Joy beach
+CharacterAddSkill(_Player, "Target_YOURMOD_Monofilament_Lash", 1);
+CharacterAddSkill(_Player, "Projectile_YOURMOD_Nanite_Swarm", 1);
+CharacterAddSkill(_Player, "Shout_YOURMOD_Overclock", 1);
+CharacterAddSkill(_Player, "Shout_YOURMOD_EMP_Burst", 1);
+CharacterAddSkill(_Player, "Shout_YOURMOD_Energy_Shield", 1);
+CharacterAddSkill(_Player, "Target_YOURMOD_Neural_Hack", 1);
+
+// ============================================
+// LEVEL-BASED GEAR GRANTS
+// Give appropriate weapons at level thresholds
+// ============================================
+IF
+DB_IsPlayer(_Player)
+AND
+CharacterLeveledUp(_Player)
+AND
+CharacterGetLevel(_Player, _Level)
+AND
+_Level >= 4
+AND
+NOT DB_YOURMOD_Violet_GaveMk1(_Player, 1)
+THEN
+DB_YOURMOD_Violet_GaveMk1(_Player, 1);
+// Level 4+: grant Photon Edge and Whip via generated treasure
+GenerateTreasure(_Player, "ST_YOURMOD_TechVendor", 4, _Player);
+
+IF
+DB_IsPlayer(_Player)
+AND
+CharacterLeveledUp(_Player)
+AND
+CharacterGetLevel(_Player, _Level)
+AND
+_Level >= 9
+AND
+NOT DB_YOURMOD_Violet_GaveMk2(_Player, 1)
+THEN
+DB_YOURMOD_Violet_GaveMk2(_Player, 1);
+// Level 9+: grant upgraded treasure at higher level
+GenerateTreasure(_Player, "ST_YOURMOD_TechVendor", 9, _Player);
+
+IF
+DB_IsPlayer(_Player)
+AND
+CharacterLeveledUp(_Player)
+AND
+CharacterGetLevel(_Player, _Level)
+AND
+_Level >= 14
+AND
+NOT DB_YOURMOD_Violet_GaveMk3(_Player, 1)
+THEN
+DB_YOURMOD_Violet_GaveMk3(_Player, 1);
+// Level 14+: another round of scaled gear
+GenerateTreasure(_Player, "ST_YOURMOD_TechVendor", 14, _Player);
+
+EXITSECTION
+ENDEXITSECTION
+ParentTargetEdge "__ALL__"

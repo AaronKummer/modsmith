@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<save>
+  <header version="2" />
+  <region id="Config">
+    <node id="root">
+      <children>
+        <node id="ModuleInfo">
+          <attribute id="Author" value="TestAuthorB" type="30" />
+          <attribute id="Description" value="Conflux Elemental Overhaul (fake test data)" type="30" />
+          <attribute id="Folder" value="ModB_5678" type="30" />
+          <attribute id="Name" value="Conflux" type="22" />
+          <attribute id="UUID" value="00000000-0000-0000-0000-000000005678" type="22" />
+        </node>
+      </children>
+    </node>
+  </region>
+</save>

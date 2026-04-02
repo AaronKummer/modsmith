@@ -1,0 +1,3 @@
+new treasuretable "ST_FireLoot"
+new subtable "1,1"
+object category "WPN_FireStaff_Odin",1,0,0,0,0,0,0,0

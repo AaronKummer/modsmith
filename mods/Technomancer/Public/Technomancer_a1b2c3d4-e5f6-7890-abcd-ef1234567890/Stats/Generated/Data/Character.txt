@@ -1,0 +1,22 @@
+// =============================================================
+// TECHNOMANCER - Characters
+// =============================================================
+
+// Violet - Technomancer vendor NPC
+new entry "YOURMOD_Violet"
+type "Character"
+data "Vitality" "100"
+data "Armor" "50"
+data "MagicArmor" "50"
+data "Strength" "10"
+data "Finesse" "14"
+data "Intelligence" "16"
+data "Constitution" "12"
+data "Memory" "14"
+data "Wits" "14"
+data "AirSpecialist" "3"
+data "WarriorLore" "2"
+data "EarthSpecialist" "2"
+data "Sight" "18"
+data "Hearing" "10"
+data "Level" "1"

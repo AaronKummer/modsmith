@@ -1,0 +1,7 @@
+new entry "WPN_FireStaff_Odin"
+type "Weapon"
+using "_Staves"
+data "Damage" "12"
+data "Damage Type" "Fire"
+data "Damage Range" "5"
+data "Value" "800"

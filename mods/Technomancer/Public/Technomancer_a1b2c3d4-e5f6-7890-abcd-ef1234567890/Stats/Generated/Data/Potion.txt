@@ -1,0 +1,56 @@
+// =============================================================
+// TECHNOMANCER - Potion Stats (buff/debuff modifiers)
+// =============================================================
+
+// Overclock buff: haste + damage
+new entry "Stats_YOURMOD_Overclocked"
+type "Potion"
+data "Movement" "200"
+data "APStart" "1"
+data "APRecovery" "1"
+data "DamageBoost" "25"
+data "Duration" "2"
+data "StatusIcon" "statIcons_Hasted"
+
+// System Crash debuff: slow + damage penalty
+new entry "Stats_YOURMOD_SystemCrash"
+type "Potion"
+data "Movement" "-50"
+data "APRecovery" "-1"
+data "DamageBoost" "-15"
+data "Duration" "1"
+data "StatusIcon" "statIcons_Slowed"
+
+// EMP Disrupted: air resistance down
+new entry "Stats_YOURMOD_EMPDisrupted"
+type "Potion"
+data "AirResistance" "-30"
+data "Duration" "1"
+data "StatusIcon" "statIcons_Shocked"
+
+// Energy Shield: magic armor restore
+new entry "Stats_YOURMOD_EnergyShield"
+type "Potion"
+data "MagicArmorBoost" "100"
+data "Duration" "2"
+data "StatusIcon" "statIcons_MagicShell"
+
+// Firewall: charm immunity (actual immunity is on the status via ImmuneFlag)
+new entry "Stats_YOURMOD_Firewall"
+type "Potion"
+data "Duration" "3"
+data "StatusIcon" "statIcons_Fortified"
+
+// Lacerated: dodge reduction
+new entry "Stats_YOURMOD_Lacerated"
+type "Potion"
+data "Dodging" "-20"
+data "Duration" "2"
+data "StatusIcon" "statIcons_Bleeding"
+
+// Nanite Devour: damage stats for the DoT
+new entry "Stats_YOURMOD_NaniteDevour"
+type "Potion"
+data "Damage" "3"
+data "DamageType" "Poison"
+data "Duration" "3"

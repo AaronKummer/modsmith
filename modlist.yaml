@@ -1,0 +1,128 @@
+# DOS2 DE Mod Install Plan
+# App ID: 435150
+
+# ============================================================
+# CORE FRAMEWORK (install first)
+# ============================================================
+
+framework:
+  - name: "Norbyte's Script Extender"
+    source: github
+    url: "https://github.com/Norbyte/ositools"
+    note: "Required by several mods. Install to DefEd/bin/, NOT base bin/"
+    required_by:
+      - Huntsman Overhaul
+      - Scoundrel Overhaul
+      - Enhanced Summon Scaling
+      - Conflux Odin Library Add-on
+      - Party Size Evolved (for 5+ multiplayer)
+
+  - name: OdinCore - Mod Services
+    workshop_id: 1512583281
+    note: "Base framework for all Odinblade mods"
+
+# ============================================================
+# ODINBLADE CLASS OVERHAULS
+# ============================================================
+
+odinblade:
+  - name: Odinblade's Pyrokinetic Class Overhaul
+    workshop_id: 1499447368
+
+  - name: Odinblade's Hydrosophist Class Overhaul
+    workshop_id: 1499442859
+
+  - name: Odinblade's Aerotheurge Class Overhaul
+    workshop_id: 1535625126
+
+  - name: Odinblade's Geomancer Class Overhaul
+    workshop_id: 1624186879
+
+  - name: Odinblade's Necromancer Class Overhaul
+    workshop_id: 1719074066
+
+  - name: Odinblade's Huntsman Class Overhaul
+    workshop_id: 2006271689
+    requires_script_extender: true
+
+  - name: Odinblade's Scoundrel Class Overhaul
+    workshop_id: 2143241477
+    requires_script_extender: true
+
+  - name: Odinblade's Enhanced Summon Scaling
+    workshop_id: 2024713367
+    requires_script_extender: true
+
+  - name: Odinblade's Spectre Class (custom class)
+    workshop_id: 1499438487
+
+  - name: Odinblade's Umbra Class (custom class)
+    workshop_id: 1499446374
+
+# ============================================================
+# CONFLUX (load AFTER Odinblade)
+# ============================================================
+
+conflux:
+  - name: Divinity Conflux - Combat Overhaul
+    workshop_id: 2124638169
+    note: "May be removed from Workshop - check Nexus as backup"
+    status: possibly_removed
+
+  - name: Conflux Odin Library Add-on
+    workshop_id: 2592042572
+    nexus: "https://www.nexusmods.com/divinityoriginalsin2definitiveedition/mods/327"
+    note: "MUST load after all Odinblade mods. Auto-detects which Odin mods are active."
+    requires_script_extender: true
+
+  - name: Conflux Heavy Enemies Add-On
+    workshop_id: 2867792855
+    note: "Optional - adds tougher enemy variants"
+
+# ============================================================
+# PARTY & GAMEPLAY
+# ============================================================
+
+gameplay:
+  - name: Party Size Evolved
+    workshop_id: 1503849808
+    note: "Raises party limit to 6 (configurable up to 10)"
+
+# ============================================================
+# COMPANIONS - Fashion Sins (Majoras)
+# ============================================================
+# WARNING: Removed from Steam Workshop for copyright violations
+# (ported models from FF, Fable, etc.)
+# Skymods mirrors may still have cached copies.
+# These are COSMETIC ARMOR sets, not full companion mods with dialog.
+# You equip the armor to look like the character.
+
+fashion_sins:
+  - name: "Majoras - Fashion Sins"
+    workshop_id: 1815898410
+    status: removed_from_workshop
+    skymods_mirror: "https://catalogue.smods.ru/archives/56043"
+    note: "1.3GB asset library. Contains Kefka, Jack of Blades, Cloud, Sephiroth, etc."
+
+  - name: "Fashion Sins: Story Addon"
+    workshop_id: 2002568973
+    status: removed_from_workshop
+    skymods_mirror: "https://catalogue.smods.ru/archives/56042"
+    note: "Adds vendors selling Fashion Sins cosmetics in story mode"
+
+  - name: "Character Creation Plus - DE"
+    workshop_id: 1513771991
+    nexus: "https://www.nexusmods.com/divinityoriginalsin2definitiveedition/mods/19"
+    status: removed_from_workshop
+
+# ============================================================
+# LOAD ORDER (tentative)
+# ============================================================
+# 1. OdinCore
+# 2. All Odinblade class overhauls (any order among themselves)
+# 3. Conflux
+# 4. Conflux Odin Library Add-on (LAST of the overhaul mods)
+# 5. Conflux Heavy Enemies (optional)
+# 6. Party Size Evolved
+# 7. Fashion Sins + Story Addon
+# 8. Our custom mods (Technomancer, etc.)

@@ -1,0 +1,22 @@
+{
+  "name": "modsmith",
+  "version": "0.1.0",
+  "description": "DOS2/BG3 mod conflict analyzer and management tool",
+  "type": "module",
+  "bin": {
+    "modsmith": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node --import tsx src/cli.ts",
+    "dev": "node --import tsx src/cli.ts",
+    "test": "node --import tsx --test src/**/*.test.ts"
+  },
+  "keywords": ["divinity", "dos2", "bg3", "modding", "mod-manager"],
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "tsx": "^4.19.0",
+    "@types/node": "^22.0.0"
+  }
+}

@@ -1,0 +1,10 @@
+// =============================================================
+// TECHNOMANCER - Treasure Tables
+// Adds skill books and weapons to vendors
+// =============================================================
+
+new treasuretable "ST_YOURMOD_TechVendor"
+new subtable "1,1"
+object category "WPN_YOURMOD_Photon_Edge",1,0,0,0,0,0,0,0
+object category "WPN_YOURMOD_Photon_Edge_2H",1,0,0,0,0,0,0,0
+object category "WPN_YOURMOD_Monofilament_Whip",1,0,0,0,0,0,0,0

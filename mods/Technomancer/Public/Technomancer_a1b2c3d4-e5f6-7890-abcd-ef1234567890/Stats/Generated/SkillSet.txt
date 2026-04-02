@@ -1,0 +1,11 @@
+// =============================================================
+// TECHNOMANCER - Skill Sets
+// =============================================================
+
+new skillset "YOURMOD_Technomancer_Skills"
+add skill "Shout_YOURMOD_EMP_Burst"
+add skill "Shout_YOURMOD_Overclock"
+add skill "Shout_YOURMOD_Energy_Shield"
+add skill "Target_YOURMOD_Monofilament_Lash"
+add skill "Target_YOURMOD_Neural_Hack"
+add skill "Projectile_YOURMOD_Nanite_Swarm"

@@ -1,0 +1,24 @@
+Version 1
+SubGoalCombiner SGC_AND
+INITSECTION
+DB_Conflux_Loaded(1);
+KBSECTION
+IF
+DB_IsPlayer(_Player)
+AND
+CharacterGetLevel(_Player, _Level)
+AND
+_Level >= 2
+THEN
+DB_Conflux_ElementalReady(_Player, 1);
+
+PROC
+Odin_GrantPyroBonus((CHARACTERGUID)_Char)
+AND
+HasActiveStatus(_Char, "BURNING", 1)
+THEN
+ApplyStatus(_Char, "CONFLUX_FIRE_EMPOWER", 3.0, 1);
+
+EXITSECTION
+ENDEXITSECTION
+ParentTargetEdge "__ALL__"

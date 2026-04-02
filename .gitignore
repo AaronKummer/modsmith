@@ -1,0 +1,9 @@
+node_modules/
+dist/
+basedata/
+unpacked/
+tools/
+*.pak
+temp_*
+conflict-report.txt
+nwn-modding-toolchain-research.md
